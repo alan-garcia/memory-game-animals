@@ -1,10 +1,19 @@
 # Memory game animals
 
-El juego de unir parejas con fotos de animales, la cual permite seleccionar la dificultad del juego: **Fácil**, **Medio**, y **Difícil**.
+El juego de unir parejas con fotos de animales, la cual permite seleccionar la dificultad del juego: **normal**, y **Difícil**.
 
 Link: https://memory-game-animals.netlify.app/
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/19a3b855-355d-41e0-9b44-223509a38492/deploy-status)](https://app.netlify.com/projects/memory-game-animals/deploys)
+
+## Scripts
+
+```bash
+pnpm dev      # Servidor de desarrollo
+pnpm build    # Comprobación de tipos y build de producción
+pnpm lint     # Análisis estático con ESLint
+pnpm test     # Tests unitarios con Vitest
+```
 
 ## Capturas
 
