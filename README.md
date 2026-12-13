@@ -18,13 +18,16 @@ pnpm test     # Tests unitarios con Vitest
 ## Capturas
 
 <p>
-  <img width="480" height="308" alt="image" src="https://github.com/user-attachments/assets/edb89ac7-a023-4a87-ba9f-c70a879f449d" />
+  <img width="584" height="286" alt="image" src="https://github.com/user-attachments/assets/4573b4fb-6bf0-49f7-8b1a-ab84f370ee85" />
 </p>
 <p>
-  <img width="471" height="473" alt="image" src="https://github.com/user-attachments/assets/f28ba8ee-9cae-496b-ae9a-e4df8c00d4ae" />
+  <img width="634" height="708" alt="image" src="https://github.com/user-attachments/assets/d0d1aa7f-9801-4b8a-a323-1524bd651355" />
 </p>
 <p>
-  <img width="478" height="547" alt="image" src="https://github.com/user-attachments/assets/2ff2e0c4-2bb2-450e-80b4-52ca829cf418" />
+  <img width="832" height="927" alt="image" src="https://github.com/user-attachments/assets/fa3bcf77-16fb-4c81-b5ea-4c2ec2dcae53" />
+</p>
+<p>
+  <img width="834" height="921" alt="image" src="https://github.com/user-attachments/assets/cecaa674-2257-46e3-b290-f9f9ad0d7610" />
 </p>
 
 ## Atribución
